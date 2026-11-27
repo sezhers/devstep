@@ -1,0 +1,230 @@
+---
+const title = "Devstep.ee";
+const description =
+  "Devstep.ee domeeni haldab nüüd Red Hornet OÜ. Otsid veebiarendajat või abi SEO-ga? Vaata meie projekte ja teenuseid.";
+---
+
+<!doctype html>
+<html lang="et">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} — veebiarendus ja SEO Red Hornet OÜ-lt</title>
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <span class="mark">devstep<span class="dot">.ee</span></span>
+      </header>
+
+      <main>
+        <section class="hero">
+          <h1>See domeen on saanud uue elu</h1>
+          <p class="lead">
+            Devstep.ee kuulus varem väikesele veebiarendusfirmale, mis on praeguseks
+            tegevuse lõpetanud. Domeeni haldab nüüd <strong>Red Hornet OÜ</strong> —
+            ja kui sa siia veebiarendajat otsima jõudsid, oled õige asja juurde
+            kõige tõenäolisemalt juba sattunud.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://hornet.ee/projektid/">Vaata meie projekte</a>
+            <a class="btn btn-ghost" href="https://hornet.ee/seo-teenus/">SEO teenus</a>
+          </div>
+        </section>
+
+        <section class="cards">
+          <article class="card">
+            <h2>Veebilehe tegemine ja haldus</h2>
+            <p>
+              Aitame olemasolevat kodulehte korrastada ja hallata, olgu see
+              WordPress või mingi muu CMS, või ehitame vajadusel uue lehe
+              nullist. Pakume ka kiireid, tasuta majutusega headless-lahendusi,
+              näiteks Astro peal ehitatud lehti, mis jooksevad
+              Cloudflare Pages’is või muus sarnases keskkonnas.
+            </p>
+            <a class="link" href="https://hornet.ee/projektid/">Vaata valminud projekte →</a>
+          </article>
+
+          <article class="card">
+            <h2>Digitaalturundus ja SEO</h2>
+            <p>
+              Red Hornet OÜ põhitegevus on digitaalturundus ja eelkõige SEO —
+              aitame kodulehtedel Google’i otsingutulemustes paremini nähtavaks
+              saada ning sealt kvaliteetset orgaanilist liiklust tuua.
+            </p>
+            <a class="link" href="https://hornet.ee/seo-teenus/">Loe lähemalt SEO teenusest →</a>
+          </article>
+        </section>
+      </main>
+
+      <footer>
+        <p>
+          Devstep.ee domeeni haldab <a href="https://hornet.ee/">Red Hornet OÜ</a>.
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>
+
+<style>
+  :root {
+    --bg: #0f1115;
+    --surface: #171a21;
+    --border: #262b35;
+    --text: #e8e9ec;
+    --muted: #9aa1ad;
+    --accent: #e4572e;
+    --accent-ink: #1a0d08;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    line-height: 1.55;
+  }
+
+  .wrap {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem 3rem;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  header {
+    margin-bottom: 3.5rem;
+  }
+
+  .mark {
+    font-weight: 700;
+    font-size: 1.1rem;
+    letter-spacing: -0.01em;
+  }
+
+  .mark .dot {
+    color: var(--accent);
+  }
+
+  main {
+    flex: 1;
+  }
+
+  .hero h1 {
+    font-size: clamp(1.8rem, 4.5vw, 2.6rem);
+    line-height: 1.2;
+    margin: 0 0 1.1rem;
+    letter-spacing: -0.015em;
+  }
+
+  .lead {
+    font-size: 1.1rem;
+    color: var(--muted);
+    max-width: 58ch;
+    margin: 0 0 2rem;
+  }
+
+  .lead strong {
+    color: var(--text);
+  }
+
+  .cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 3.5rem;
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 0.7rem 1.3rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+  }
+
+  .btn-primary {
+    background: var(--accent);
+    color: var(--accent-ink);
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-1px);
+  }
+
+  .btn-ghost {
+    border: 1px solid var(--border);
+    color: var(--text);
+  }
+
+  .btn-ghost:hover {
+    border-color: var(--accent);
+  }
+
+  .cards {
+    display: grid;
+    gap: 1.25rem;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.6rem;
+  }
+
+  .card h2 {
+    font-size: 1.1rem;
+    margin: 0 0 0.6rem;
+  }
+
+  .card p {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin: 0 0 1rem;
+  }
+
+  .link {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+  }
+
+  .link:hover {
+    text-decoration: underline;
+  }
+
+  footer {
+    margin-top: 4rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+
+  footer a {
+    color: var(--muted);
+    text-decoration: underline;
+  }
+
+  footer a:hover {
+    color: var(--text);
+  }
+</style>
